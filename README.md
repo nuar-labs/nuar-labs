@@ -1,4 +1,4 @@
-# Hi, I'm Nuar 👋
+# Hi, I'm Nursultan, you can call me Nurs 👋
 
 **Backend Developer** based in Tokyo 🇯🇵  
 Open to **Remote** / **Tokyo** roles
